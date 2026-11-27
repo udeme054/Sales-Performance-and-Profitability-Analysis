@@ -128,7 +128,7 @@ Answers to the business questions:
 - PivotTables and PivotCharts
 - Slicers and interactive dashboard design
 - KPI tracking and data storytelling
-- Business insight generation and recommendations
+- Business insight generation and recommendations 
 - Documentation (GitHub README)
 
 ## Conclusion

@@ -137,7 +137,7 @@ The business generated **₦2.33B in revenue and ₦465.7M in profit** at a 20% 
 ## Author
 **Udeme**
 Data Analyst 
-[LinkedIn](www.linkedin.com/in/udeme-jackson-0a0887144) | [GitHub]() | [Email](#)
+[LinkedIn](www.linkedin.com/in/udeme-jackson-0a0887144) | [GitHub](https://github.com/udeme054/Sales-Performance-and-Profitability-Analysis.git) | [Email](udemejackson2016@gmail.com)
 
 # Project Gallery
 ![Alt text](https://github.com/udeme054/Sales-Performance-and-Profitability-Analysis/blob/b0440ca13178b6ad328f21913114786480f9e426/Sales%20performance%20Dashboard.png)

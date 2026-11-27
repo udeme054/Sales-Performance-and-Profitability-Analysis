@@ -136,6 +136,6 @@ The business generated **₦2.33B in revenue and ₦465.7M in profit** at a 20% 
 
 ## Author
 **Udeme**
-Data Analyst (Entry Level)
-[LinkedIn](#) | [GitHub](#) | [Email](#)
+Data Analyst 
+[LinkedIn](www.linkedin.com/in/udeme-jackson-0a0887144) | [GitHub]() | [Email](#)
 
